@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+frontend/node_modules/
+
+# next.js / build output
+.next/
+out/
+frontend/.next/
+frontend/out/
+
+# env / secrets
+.env
+.env.local
+*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# misc
+.DS_Store
+_*.mjs
